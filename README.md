@@ -1,1 +1,1 @@
-# OpenMM-benchmark
+# openmm_benchmark
