@@ -1,0 +1,8 @@
+Platform: CUDA
+Precision: mixed
+
+bmimbf4_3200_saptpol_pme
+nbMethod :  2
+Step Size: 1 fs
+Integrated 446836 steps in 1223.5 seconds
+31.5543 ns/day

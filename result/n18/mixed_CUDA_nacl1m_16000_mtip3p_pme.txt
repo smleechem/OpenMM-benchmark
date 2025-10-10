@@ -1,0 +1,8 @@
+Platform: CUDA
+Precision: mixed
+
+nacl1m_16000_mtip3p_pme
+nbMethod :  2
+Step Size: 1 fs
+Integrated 2705592 steps in 1192.9 seconds
+195.962 ns/day
